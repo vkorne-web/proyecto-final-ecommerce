@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nombre": "Auriculares Bluetooth Pro",
+    "precio": 49900,
+    "categoria": "audio",
+    "imagen": "assets/auriculares.jpg",
+    "stock": 15
+  },
+  {
+    "id": 2,
+    "nombre": "Teclado Mecánico RGB",
+    "precio": 85000,
+    "categoria": "perifericos",
+    "imagen": "assets/teclado.jpg",
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "nombre": "Mouse Inalámbrico Ergonómico",
+    "precio": 32500,
+    "categoria": "perifericos",
+    "imagen": "assets/raton.jpg",
+    "stock": 20
+  },
+  {
+    "id": 4,
+    "nombre": "Monitor 24\" Full HD",
+    "precio": 189900,
+    "categoria": "monitores",
+    "imagen": "assets/monitor.jpg",
+    "stock": 5
+  },
+  {
+    "id": 5,
+    "nombre": "Webcam HD 1080p",
+    "precio": 41000,
+    "categoria": "streaming",
+    "imagen": "assets/webcam.jpg",
+    "stock": 12
+  }
+]

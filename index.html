@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore | Simulador E-commerce</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>TechStore</h1>
+    <nav class="nav-cart">
+      <span id="cart-count">🛒 Carrito: 0 items</span>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="products-grid" class="products-grid"></section>
+
+    <section id="checkout-section" class="checkout-section hidden">
+      <h2>Finalizar Compra</h2>
+      <form id="checkout-form" class="checkout-form">
+        <input type="text" id="client-name" name="clientName" required>
+        <input type="email" id="client-email" name="clientEmail" required>
+        <input type="text" id="client-address" name="clientAddress" required>
+        <button type="submit" id="btn-confirm-purchase">Confirmar Compra</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 TechStore - Proyecto Final JavaScript</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
